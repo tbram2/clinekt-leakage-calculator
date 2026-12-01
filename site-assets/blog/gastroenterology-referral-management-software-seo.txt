@@ -1,0 +1,49 @@
+Name (H1 / CMS Name field): Gastroenterology Referral Management Software: Where Referrals Stall
+Slug: gastroenterology-referral-management-software
+Date: 2026-12-01
+Category: Blog
+
+seo-title (<=60 chars, drives <title> tag, no fallback to Name per playbook hard requirement):
+Gastroenterology Referral Management Software (2026)
+(54 chars)
+
+short-description (<=155 chars):
+Why gastroenterology referrals stall even after scheduling fixes, and what referral management software should do about triage and follow-up.
+(145 chars)
+
+Target queries:
+- gastroenterology referral management software
+- gi referral management software
+- gastroenterology referral tracking
+- colonoscopy referral software
+- gastroenterology referral leakage
+
+Thumbnail (fixed asset per standing 2026-10-12 directive, never image-generated):
+- fileId: 6ab2e9883f43dcf6eefd56e1
+- url: https://cdn.prod.website-files.com/698f93a7f3fe10ac9229e523/6ab2e9883f43dcf6eefd56e1_blog-card-clinekt-wordmark.png
+- alt: Clinekt
+
+Internal links used (6): /gastroenterology, /blog/gastroenterology-patient-engagement-software, /patient-engagement-software, /leakage-calculator, /book-a-demo, /case-studies/baldwin-bone-joint-ai-case-study
+
+External named sources (2, GI-specific, hyperlinked in body):
+1. Bongers Q, Crotty BH, Decker MC, Fangman J. "Does a Centralized Scheduling Process Improve Referral Timeliness?" WMJ (Wisconsin Medical Journal). 2021;120(3):200-204. Retrospective study of a midwestern academic health system's move to centralized scheduling across cardiology, nephrology, gastroenterology, and neurology referrals; gastroenterology referral completion (appointment within 3 months of order) rose from 54.2% to 67.3%, the largest gain of any specialty studied, while cardiology completion fell and the other two specialties showed no significant change. https://wmjonline.org/wp-content/uploads/2021/120/2/bongers.pdf (verified via WebSearch cross-reference against the WMJ abstract page wmjonline.org/?p=5125, which confirms the authors, journal, volume/issue, and both percentages directly; the PDF itself could not be text-extracted via WebFetch, binary/compressed stream, so the abstract-page corroboration is the verification path, consistent with the fallback pattern used elsewhere in this program when a primary PDF/DOI page cannot be directly read)
+2. AMN Healthcare. "2025 Survey of Physician Appointment Wait Times." 2025, reported in AMN's own physician blog "The Growing Challenges with Physician Appointment Wait Times" (2025-06-30). Gastroenterology averaged 40 days for a new-patient appointment, one of the longest waits of any specialty the survey tracked. https://www.amnhealthcare.com/amn-insights/physician/blog/the-growing-challenges-with-physician-appointment-wait-times/ (verified via direct WebFetch of the AMN blog page; same underlying 2025 survey and same verification already used on the live gastroenterology-patient-engagement-software pillar post published 2026-11-26, reused here since the stat applies equally to the access/triage framing of a referral-management article)
+
+Compliance notes:
+- No "visitor", "read-only", "open slots", "symptom checker", "chatbot", "patient activation" (category word), "four agents"/"4 agents"/"three agents"/"all four", "diagnosis", "BAA" anywhere (verified via grep, clean).
+- No em/en dashes anywhere (verified via grep, clean).
+- No dollar figures for Clinekt pricing/results (verified via grep, clean); third-party stats have no dollar figures either.
+- No "free pilot"/"free trial"/"first month free"/"month to month" wording (verified via grep, clean).
+- Agents referenced individually, in order, one word each, lowercase: Inbound, Recall, Outbound, Care, never counted.
+- "Screens"/"screening" used, never "diagnosis"/"symptom checker".
+- Baldwin Bone & Joint proof point used with explicit cross-specialty caveat ("an orthopedic group rather than a gastroenterology practice"), canon numbers verified directly against Clinekt Brain/results/_overview.md via gbrain CLI (hosted gbrain MCP connector unavailable this session) (263 qualified surgical leads / 159 appointments / 60% booking rate, single quarter, founder-verified 2026-07-01).
+- 82% after-hours stat matches canon (results/_overview.md: "82% of patients try to book outside office hours").
+- /gastroenterology page itself NOT edited (Taylor's call per RULES 2026-09-02 on specialty page copy); only linked to.
+- Body uses h2/h3/p/strong/em/a/ul/ol only, no tables.
+- ~1,488 words, 11 H2s, 5 FAQ H3s, 1 ordered list (6-step how-to), 1 unordered list (key takeaways).
+
+Topic selection rationale (why this topic, why today):
+- IMPORTANT CORRECTION mid-run: this playbook's first topic choice today was the gastroenterology-patient-engagement-software PILLAR post, selected from the local llms.txt corpus and the 2026-11-25 obgyn post's own topic note (which named gastroenterology as the next open specialty gap). A live Webflow CMS check before writing to Webflow (list_collection_items filter slug.eq) found that pillar post ALREADY LIVE, published 2026-11-26 (item 6b08176c15e7a1bc439a0af8) -- llms.txt had simply not been updated since. Caught before any Webflow write; the draft .md/.html/seo.txt files for that duplicate topic were deleted from this repo without being committed. This is the exact failure mode flagged in flags/2026-11-27.md item 3 (a prior self-caught duplicate-cluster publish) and confirms that playbook's own process-improvement note: a live-CMS check, not just the local llms.txt corpus, is the authoritative pre-write duplicate gate.
+- Re-did topic selection against the live CMS directly: gastroenterology and OB/GYN are the two newest specialty hubs (added 2026-11-12) and each has exactly ONE live blog post, its own pillar/buyer's-guide (gastroenterology 11-26, obgyn 11-25; confirmed via list_collection_items filter slug.contains for each, both returning a single item). Every other specialty in the program (orthopedics, dentistry, physical therapy, oral surgery, primary care/family medicine, ophthalmology, cardiology, rheumatology, urology, pediatrics, behavioral health, dermatology, neurology) already has multiple job-specific articles beyond its pillar post.
+- Chose "referral management" as the job for gastroenterology specifically (over OB/GYN, over gastroenterology's other open job slots) because GI is unusually referral-driven (most new GI volume arrives via primary care referral rather than direct self-pay booking, unlike OB/GYN), referral management is an already-proven article type built for nearly every other specialty (neurology, dermatology, pediatric, family-medicine, primary-care, orthopedic referral-management-software all live), and fresh, specific, nameable research (the Bongers WMJ completion-rate study) supports a genuinely new angle distinct from the pillar post's own stats (AMN wait time, Cleveland Clinic cancellation study, JAMA Network Open stool-test follow-up study) rather than restating them.
+- No open blog-engine work order found in flags/2026-11-28.md through flags/2026-12-01.md (grepped, no matches). specialty-job-matrix (marketing/specialty-job-matrix, scoped to the original WO-B7 11-specialty list) remains FULL per its 2026-09-14 status; this topic falls outside that grid's original scope (gastroenterology/OB/GYN are later additions, same as neurology/family-medicine before them), consistent with how every other post-WO-B7 specialty's job articles were chosen.
