@@ -145,6 +145,17 @@ Published 2026-11-24. One guide per job for each EHR Clinekt connects to (AI rec
 - [AI Receptionist and Patient Engagement Software for Tennessee Practices (2026)](https://clinekthealth.com/blog/ai-receptionist-for-tennessee-medical-practices): What a Tennessee practice should look for in an AI receptionist, with Census and HRSA figures and the state text and AI rules to check first.
 - [AI Receptionist and Patient Engagement Software for Texas Practices (2026)](https://clinekthealth.com/blog/ai-receptionist-for-texas-medical-practices): What Texas practices should look for in an AI receptionist, with state numbers and the 2025 Texas laws on AI, health records and texting.
 
+## Guides to scheduling, patient engagement solutions, patient acquisition and AI agents
+
+Published 2026-12-01. Six guides that answer the searches for patient scheduling software, patient self-scheduling, medical appointment scheduling software, patient engagement solutions, patient acquisition and AI agents for healthcare. In the one comparison, Clinekt is listed first and every other vendor is described from its own published pages.
+
+- [AI Agents for Healthcare: What They Do in a Medical Practice (2026)](https://clinekthealth.com/blog/ai-agents-for-healthcare): What AI agents for healthcare do in a medical practice, what they should never do, the rules that apply, and seven questions to ask any vendor.
+- [Best Patient Scheduling Software for Medical Practices (2026): 8 Compared](https://clinekthealth.com/blog/best-patient-scheduling-software): Eight patient scheduling tools for medical practices, each described from its own pages, plus seven questions to ask before your practice signs.
+- [Medical Appointment Scheduling Software: A Buyer's Guide for 2026](https://clinekthealth.com/blog/medical-appointment-scheduling-software): How medical appointment scheduling software works in 2026, the four kinds, the features that matter, how it is priced and what to ask vendors.
+- [Patient Acquisition for Specialty Practices: A 2026 Guide](https://clinekthealth.com/blog/patient-acquisition-for-specialty-practices): How specialty practices acquire new patients in 2026: where they come from, how to measure cost per acquired patient, and where new patients get lost.
+- [Patient Engagement Solutions by Practice Type: A 2026 Guide](https://clinekthealth.com/blog/patient-engagement-solutions): Which patient engagement solution fits a solo practice, a specialty group, a multi-location group or a health system, and what to ask first.
+- [What Is Patient Self-Scheduling? How It Works in a Medical Practice (2026)](https://clinekthealth.com/blog/what-is-patient-self-scheduling): Patient self-scheduling explained: how patients book their own visits, what the studies show, what goes wrong, and the rules that fix it.
+
 ## Company
 
 - [FAQs](https://clinekthealth.com/faqs)
@@ -177,7 +188,7 @@ Published 2026-11-24. One guide per job for each EHR Clinekt connects to (AI rec
 - [43% of Patients Book After Hours. Where They Go](https://clinekthealth.com/blog/after-hours-patient-booking): 43% of appointments are booked after hours, 14% overnight. See where those patients go when no one answers, and how specialty practices capture them instead.
 - [What Should a Dental AI Front Desk Handle?](https://clinekthealth.com/blog/ai-front-desk-for-dental-practices): What an AI front desk should handle for a dental or oral surgery practice, from GP referral intake to post-op logistics, and what stays with staff.
 - [What Should an Orthopedic AI Front Desk Handle?](https://clinekthealth.com/blog/ai-front-desk-for-orthopedic-practices): The orthopedic call taxonomy, subspecialty routing rules, and referral math behind an AI front desk that works, drawn from live ortho deployments.
-- [AI Medical Scheduling Software: Buyer's Guide](https://clinekthealth.com/blog/ai-medical-scheduling-software): AI medical scheduling software, evaluated: the six things it must do, the compliance non-negotiables, and the proof to demand before you sign.
+- [AI Medical Scheduling Software: What It Does and What to Ask (2026)](https://clinekthealth.com/blog/ai-medical-scheduling-software): What AI medical scheduling software must do, the compliance points that matter, and the proof to ask for before your practice signs a contract.
 - [AI Receptionist for a Dental Practice: Buyer's Guide](https://clinekthealth.com/blog/ai-receptionist-for-dental-practice): A buying guide for dental practices evaluating an AI receptionist: what to test in a demo, PMS integration checks, and where a human still belongs.
 - [AI Receptionist for Medical Offices and Clinics: 9 Compared](https://clinekthealth.com/blog/ai-receptionist-for-medical-practice): 9 AI receptionists for medical offices and clinics compared on call answering, booking into the schedule, HIPAA and cost. Updated November 2026.
 - [Best AI Voice Agent for Orthopedic Practices (2026)](https://clinekthealth.com/blog/best-ai-voice-agent-for-orthopedic-practice): Compare six AI voice agents for orthopedic practices: ClinicFlow, Hello Patient, Flexbone, Clarion, Prosper AI, and Clinekt, and where each one stops.
