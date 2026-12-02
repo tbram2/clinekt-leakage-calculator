@@ -95,5 +95,5 @@ var AGENT_ID = "agent_6401kz4n64k7esd9x4ssbh6srrf6";
   document.getElementById("ckvTap").addEventListener("click", function(){ orb.click(); });
   /* every "talk to the agent" button on this page starts the conversation here, in the hero */
   [].slice.call(document.querySelectorAll('a[href="#talk"]')).forEach(function(a){
-    a.addEventListener("click", function(e){ e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); if(!conv && !connecting) start(); });
+    a.addEventListener("click", function(e){ e.preventDefault(); document.getElementById("talk").scrollIntoView({ behavior: "smooth", block: "center" }); if(!conv && !connecting) start(); });
   });
