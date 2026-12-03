@@ -61,10 +61,10 @@ call:'<svg viewBox="0 0 24 24"><path d="M21 16.700v2.700a2 2 0 0 1-2.200 2 18.80
 web:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.600 3.800 5.600 3.800 9s-1.300 6.400-3.800 9c-2.500-2.600-3.800-5.600-3.800-9s1.300-6.400 3.800-9z"/></svg>',
 ai:'<svg viewBox="0 0 24 24"><rect x="3.500" y="4.500" width="17" height="12" rx="2.500"/><path d="M8.500 20h7M12 16.500V20"/></svg>'};
 var SCENES=[
-{way:'text', via:'Text message', said:'Do you have anything before Friday?', when:'Booked Thursday at 3:30 PM'},
-{way:'web', via:'Website', said:'New patient, earliest visit please.', when:'Booked Monday at 10:30 AM'},
-{way:'ai', via:'AI assistant', said:'Book me an appointment this week.', when:'Booked Friday at 1:15 PM'},
-{way:'call', via:'Phone call', said:'I need a follow-up appointment.', when:'Booked Thursday at 9:40 AM'}];
+{way:'text', via:'Text message', said:'Do you have anything before Friday?', when:'You’re booked for Thursday at 3:30 PM.'},
+{way:'web', via:'Website', said:'New patient, earliest visit please.', when:'You’re booked for Monday at 10:30 AM.'},
+{way:'ai', via:'AI assistant', said:'Book me an appointment this week.', when:'You’re booked for Friday at 1:15 PM.'},
+{way:'call', via:'Phone call', said:'I need a follow-up appointment.', when:'You’re booked for Thursday at 9:40 AM.'}];
 SCENES=[SCENES[2],SCENES[0],SCENES[1],SCENES[3]];
 function one(s){ return g.querySelector(s); }
 var glyph=one('.bkm-glyph'), via=one('.bkm-name'), said=one('.bkm-said'), words=one('.bkm-words'), rest=one('.bkm-rest'), done=one('.bkm-when');
@@ -74,20 +74,25 @@ if(shot) document.documentElement.classList.add('shot');
 function lay(S,typed,booked){
 glyph.innerHTML=ICON[S.way]; via.textContent=S.via; done.textContent=S.when;
 words.textContent=typed?S.said:''; rest.textContent=typed?'':S.said;
-g.classList.remove('bkm-typing','bkm-sent'); g.classList.toggle('bkm-has',!!typed); g.classList.toggle('bkm-booked',!!booked); }
+g.classList.remove('bkm-typing','bkm-sent','bkm-answering'); g.classList.toggle('bkm-has',!!typed); g.classList.toggle('bkm-booked',!!booked);
+if(booked) g.classList.add('bkm-sent'); }
+function send(){
+var a=said.getBoundingClientRect().left; g.classList.add('bkm-sent'); var b=said.getBoundingClientRect().left;
+said.style.transition='none'; said.style.transform='translateX('+(a-b)+'px)'; void said.offsetWidth; said.style.transition=''; said.style.transform=''; }
 function type(text,ms,then){
 var i=0; words.textContent=''; g.classList.add('bkm-typing','bkm-has');
 (function tick(){ var c=text.charAt(i++), sp=document.createElement('span'); sp.textContent=c; words.appendChild(sp); rest.textContent=text.slice(i);
 if(i<text.length) setTimeout(tick,ms*(c==='.'||c==='?'||c===','?5:1));
-else { setTimeout(function(){ g.classList.remove('bkm-typing'); g.classList.add('bkm-sent'); },700);
-setTimeout(then,1000); } })(); }
+else { setTimeout(function(){ g.classList.remove('bkm-typing'); send(); },450);
+setTimeout(function(){ g.classList.add('bkm-answering'); },870);
+setTimeout(then,1820); } })(); }
 function play(k,fade){ var S=SCENES[k];
 if(fade) g.classList.add('bkm-out');
 setTimeout(function(){ lay(S,false,false); void g.offsetWidth; g.classList.remove('bkm-out'); dots.come();
 setTimeout(function(){ type(S.said,32,function(){
-g.classList.add('bkm-booked'); dots.booked();
-setTimeout(function(){ dots.leave(); },1100);
-setTimeout(function(){ play((k+1)%SCENES.length,true); },4400); }); },900);
+g.classList.remove('bkm-answering'); g.classList.add('bkm-booked'); dots.booked();
+setTimeout(function(){ dots.leave(); },900);
+setTimeout(function(){ play((k+1)%SCENES.length,true); },2500); }); },900);
 },fade?340:0); }
 var m=/[?&]scene=(\d)/.exec(q), first=m?Math.min(SCENES.length,Math.max(1,+m[1]))-1:0;
 if(still){ lay(SCENES[first],true,bookedShot); return; }
