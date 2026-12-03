@@ -97,6 +97,12 @@ html.shot .hero .bkm.bkm-c .bkm-words::after{opacity:0}
 html.shot .hero .bkm .bkm-typ i{animation:none}
 @media(prefers-reduced-motion:reduce){.hero .bkm .bkm-typ i{animation:none}}
 .hero .copy .bkm-kick{margin:0 0 clamp(8px,1.5vh,15px);font-size:clamp(13.5px,1.06vw,15.5px);line-height:1.3;font-weight:600;letter-spacing:0;color:#0071e3}
+.hero .bkm .bkm-who{display:none}
+.hero .bkm.bkm-c2 .bkm-who{display:block;grid-area:1/1/2/6;align-self:end;justify-self:start;height:0;overflow:visible;padding-left:13px;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .2s ease,transform .3s var(--ease)}
+.hero .bkm.bkm-c2 .bkm-who>span{display:block;padding-top:.3em;font-size:clamp(14px,.58em,17px);line-height:1.35;letter-spacing:-.005em;font-weight:400;color:var(--wbody);white-space:nowrap}
+.hero .bkm.bkm-c2.bkm-booked .bkm-who{opacity:1;transform:none;transition:opacity .32s ease .16s,transform .45s var(--ease) .16s}
+.hero .bkm.bkm-c2.bkm-t .bkm-who{display:none}
+@media(min-width:601px){.hero .bkm.bkm-c2 .bkm-who{padding-left:15px}}
 .hero .bkm.bkm-out .bkm-via,.hero .bkm.bkm-out .bkm-pill{opacity:0;transition:opacity .3s ease}
 html.shot .hero .bkm *{transition:none!important}
 html.bk-words .hero .copy .sub{text-wrap:balance}

@@ -61,19 +61,19 @@ call:'<svg viewBox="0 0 24 24"><path d="M21 16.700v2.700a2 2 0 0 1-2.200 2 18.80
 web:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.600 3.800 5.600 3.800 9s-1.300 6.400-3.800 9c-2.500-2.600-3.800-5.600-3.800-9s1.300-6.400 3.800-9z"/></svg>',
 ai:'<svg viewBox="0 0 24 24"><rect x="3.500" y="4.500" width="17" height="12" rx="2.500"/><path d="M8.500 20h7M12 16.500V20"/></svg>'};
 var SCENES=[
-{way:'text', via:'Text message', said:'Do you have anything before Friday?', when:'Booked Thursday at 3:30 PM', reply:'You’re booked for Thursday at 3:30 PM.'},
-{way:'web', via:'Website', said:'New patient, earliest visit please.', when:'Booked Monday at 10:30 AM', reply:'You’re booked for Monday at 10:30 AM.'},
-{way:'ai', via:'AI assistant', said:'Book me an appointment this week.', when:'Booked Friday at 1:15 PM', reply:'You’re booked for Friday at 1:15 PM.'},
-{way:'call', via:'Phone call', said:'I need a follow-up appointment.', when:'Booked Thursday at 9:40 AM', reply:'You’re booked for Thursday at 9:40 AM.'}];
+{way:'text', who:'Dr. Brooks · Orthopedics · Westwood', via:'Text message', said:'Do you have anything before Friday?', when:'Booked Thursday at 3:30 PM', reply:'You’re booked for Thursday at 3:30 PM.'},
+{way:'web', who:'Dr. Bennett · Oral Surgery · Glendale', via:'Website', said:'New patient, earliest visit please.', when:'Booked Monday at 10:30 AM', reply:'You’re booked for Monday at 10:30 AM.'},
+{way:'ai', who:'Dr. Carter · Dermatology · Pasadena', via:'AI assistant', said:'Book me an appointment this week.', when:'Booked Friday at 1:15 PM', reply:'You’re booked for Friday at 1:15 PM.'},
+{way:'call', who:'Dr. Hayes · Ophthalmology · Burbank', via:'Phone call', said:'I need a follow-up appointment.', when:'Booked Thursday at 9:40 AM', reply:'You’re booked for Thursday at 9:40 AM.'}];
 SCENES=[SCENES[2],SCENES[0],SCENES[1],SCENES[3]];
 function one(s){ return g.querySelector(s); }
-var glyph=one('.bkm-glyph'), via=one('.bkm-name'), said=one('.bkm-said'), words=one('.bkm-words'), rest=one('.bkm-rest'), done=one('.bkm-when');
+var glyph=one('.bkm-glyph'), via=one('.bkm-name'), said=one('.bkm-said'), words=one('.bkm-words'), rest=one('.bkm-rest'), done=one('.bkm-when'), who=one('.bkm-who span');
 var q=location.search, shot=/[?&]shot\b/.test(q), bookedShot=/[?&]state=booked\b/.test(q);
 var THREAD=g.classList.contains('bkm-t');
 var still=shot||!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
 if(shot) document.documentElement.classList.add('shot');
 function lay(S,typed,booked){
-glyph.innerHTML=ICON[S.way]; via.textContent=S.via; done.textContent=THREAD?S.reply:S.when;
+glyph.innerHTML=ICON[S.way]; via.textContent=S.via; done.textContent=THREAD?S.reply:S.when; if(who) who.textContent=S.who||'';
 words.textContent=typed?S.said:''; rest.textContent=typed?'':S.said;
 g.classList.remove('bkm-typing','bkm-sent','bkm-answering'); g.classList.toggle('bkm-has',!!typed); g.classList.toggle('bkm-booked',!!booked);
 if(booked) g.classList.add('bkm-sent'); }
