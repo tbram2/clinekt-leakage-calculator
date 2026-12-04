@@ -2,7 +2,7 @@
 
 > Clinekt Health makes AI agents for the medical front office, in the patient engagement software category. Our AI agents answer, book and bring back patients for specialty medical practices and health systems, and they book every appointment directly into the practice's existing EHR schedule. Practices go live the same day. White-labeled to each practice, HIPAA compliant, SOC 2 Type II, AES-256.
 
-Who it is for: practice administrators, owner physicians and health-system access leaders in orthopedics, physical therapy, oral surgery, dentistry, dermatology, ophthalmology, urology, primary care, cardiology, pediatrics, rheumatology, behavioral health, OB/GYN and gastroenterology, and health systems that run those service lines.
+Who it is for: practice administrators, owner physicians and health-system access leaders in orthopedics, physical therapy, oral surgery, dentistry, dermatology, ophthalmology, urology, primary care, cardiology, pediatrics, rheumatology, behavioral health, OB/GYN, gastroenterology, ENT, and allergy and asthma, and health systems that run those service lines.
 
 What the agents do:
 - Inbound Agent: answers every new patient and every referral by phone, text, email and website chat, day and night, books the visit, and verifies insurance eligibility before the visit.
@@ -79,6 +79,8 @@ How to start: book a 15-minute demo at https://clinekthealth.com/book-a-demo. We
 - [Behavioral Health Patient Engagement Software](https://clinekthealth.com/behavioral-health): AI agents that answer every inquiry, book first appointments, and bring back patients who dropped off.
 - [OB/GYN Patient Engagement Software](https://clinekthealth.com/obgyn): AI agents that answer every call and new patient, book annual exams and prenatal visits, and bring overdue patients back.
 - [Gastroenterology Patient Engagement Software](https://clinekthealth.com/gastroenterology): AI agents that answer every referral and call, book consults, and bring patients back when surveillance is due.
+- [ENT Patient Engagement Software](https://clinekthealth.com/ent): AI agents that answer every referral and call, book consults, and bring patients back for overdue follow-ups.
+- [Allergy and Asthma Patient Engagement Software](https://clinekthealth.com/allergy-asthma): AI agents that answer every call and new patient, book testing and new-patient visits, and keep shot schedules on track.
 - [Patient Engagement Platform for Health Systems](https://clinekthealth.com/health-systems): AI agents that book every new patient, bring dormant patients back, and report by site.
 
 ## Try it
