@@ -1,6 +1,6 @@
 ﻿# Clinekt Health
 
-> Clinekt Health is a patient engagement company. Our AI agents (Inbound, Recall, Outbound, Care) answer and book new patients and referrals, bring overdue patients back from the EHR, bring in net-new patients, and run care and review requests between visits, booking every appointment directly into the practice's existing EHR schedule, in the practice's own brand.
+> Clinekt Health makes AI agents for the medical front office, in the patient engagement software category. Our AI agents (Inbound, Recall, Outbound, Care) answer and book new patients and referrals, bring overdue patients back from the EHR, bring in net-new patients, and run care and review requests between visits, booking every appointment directly into the practice's existing EHR schedule, in the practice's own brand.
 
 Website: https://clinekthealth.com
 Demo: https://clinekthealth.com/book-a-demo
