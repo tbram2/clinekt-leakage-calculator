@@ -1,0 +1,21 @@
+Meta title (<=60 chars): Physical Therapy Patient Scheduling Software: AI Guide
+Character count: 55
+
+Meta description (<=155 chars): What physical therapy scheduling software should handle: visit types, referrals, insurance and after-hours booking, and how to evaluate it.
+Character count: 138
+
+Slug: physical-therapy-patient-scheduling-software
+
+Target queries (WO-K1 item 3 of 13, queue/2026-12-01/wo-k-ten-search-targets.md; supports locked targets 4/5/6 "patient scheduling software" cluster):
+- physical therapy patient scheduling software
+- physical therapy scheduling software
+- PT scheduling software
+- direct access physical therapy scheduling
+- physician referral physical therapy scheduling
+
+Short Description (CMS field, <=155 chars): What physical therapy scheduling software should handle: visit types, referrals, insurance and after-hours booking, and how to evaluate it.
+
+Named sources used (verified live this run, 2026-12-04):
+1. APTA, "State of Direct Access to Physical Therapist Services," 2025 report - https://www.apta.org/apta-and-you/news-publications/reports/2025/state-of-direct-access-to-physical-therapist-services (21 states unrestricted direct access; all 50 states + DC + USVI have at least provisional direct access)
+2. APTA, "Consumer Perceptions," September 2025 report - https://www.apta.org/apta-and-you/news-publications/reports/2025/apta-consumer-perceptions (90% of PT patients referred by a physician)
+3. Bhavsar NA, Doerfler SM, Giczewska A, Alhanti B, Lutz A, Thigpen CA, George SZ. "Prevalence and predictors of no-shows to physical therapy for musculoskeletal conditions." PLOS ONE, May 28, 2021, 16(5):e0251336 - https://pmc.ncbi.nlm.nih.gov/articles/PMC8162651 (444,995 patients; 73% missed at least one appointment during a PT episode of care)
