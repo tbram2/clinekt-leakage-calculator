@@ -158,6 +158,17 @@ Published 2026-12-01. Six guides that answer the searches for patient scheduling
 - [Patient Engagement Solutions by Practice Type: A 2026 Guide](https://clinekthealth.com/blog/patient-engagement-solutions): Which patient engagement solution fits a solo practice, a specialty group, a multi-location group or a health system, and what to ask first.
 - [What Is Patient Self-Scheduling? How It Works in a Medical Practice (2026)](https://clinekthealth.com/blog/what-is-patient-self-scheduling): Patient self-scheduling explained: how patients book their own visits, what the studies show, what goes wrong, and the rules that fix it.
 
+## Guides to the AI front desk and front office automation
+
+Published 2026-12-07. Six guides for practices looking at an AI front desk: the software compared, front desk automation task by task, an AI front desk beside front desk staff, and the front desk in physical therapy, ENT and primary care. In the one comparison, Clinekt is listed first and every other vendor is described from its own published pages.
+
+- [AI Front Desk for ENT Practices: The Front Office Technology Guide (2026)](https://clinekthealth.com/blog/ai-front-desk-for-ent-practices): What an AI front desk handles in an ENT practice, how it fits the front office technology you already run, and what to ask before you choose one.
+- [AI Front Desk for Physical Therapy Practices: What It Handles (2026)](https://clinekthealth.com/blog/ai-front-desk-for-physical-therapy-practices): What an AI front desk handles in a physical therapy clinic: evaluations, the visits that follow, cancellations, referrals and patients who stopped coming.
+- [AI Front Desk for Primary Care Practices: What It Handles (2026)](https://clinekthealth.com/blog/ai-front-desk-for-primary-care-practices): What an AI front desk handles in a primary care practice: sick visits, wellness visits, new patients, insurance and reminders, and what stays with staff.
+- [AI Front Desk vs Hiring Front Desk Staff: How Practices Decide (2026)](https://clinekthealth.com/blog/ai-front-desk-vs-hiring-front-desk-staff): Short at the front desk? See what a new hire covers, what an AI front desk covers, and how most practices split the work between the two.
+- [Best AI Front Desk Software for Medical Practices (2026): 8 Compared](https://clinekthealth.com/blog/best-ai-front-desk-software): Eight AI front desk tools for medical practices, compared from their own pages: what each answers, books and hands to staff, and who it fits.
+- [Front Desk Automation for Medical Practices: What to Automate First (2026)](https://clinekthealth.com/blog/front-desk-automation-for-medical-practices): What to automate first at a medical front desk, in order: after-hours calls, scheduling, insurance, reminders, referrals and overdue patients.
+
 ## Company
 
 - [FAQs](https://clinekthealth.com/faqs)
