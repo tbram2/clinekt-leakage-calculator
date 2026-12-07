@@ -1,0 +1,23 @@
+Meta title (<=60 chars): Oral Surgery Patient Scheduling Software: AI Guide
+Character count: 51
+
+Meta description (<=155 chars): What oral surgery scheduling software should handle: referrals, visit types, insurance and after-hours booking, and how to evaluate it.
+Character count: 136
+
+Slug: oral-surgery-patient-scheduling-software
+
+Target queries (WO-K1 item 4 of 13, queue/2026-12-01/wo-k-ten-search-targets.md; supports locked targets 4/5/6 "patient scheduling software" cluster):
+- oral surgery patient scheduling software
+- oral surgery scheduling software
+- OMS scheduling software
+- dental referral scheduling software
+- wisdom teeth extraction scheduling
+
+Short Description (CMS field, <=155 chars): What oral surgery scheduling software should handle: referrals, visit types, insurance and after-hours booking, and how to evaluate it.
+
+Named sources used (verified live this run, 2026-12-07):
+1. Anagha KA, Megha M, Karuveettil V, Vijay Kumar S. "Perceptions of barriers towards dental appointment keeping among patients of a tertiary care setting: A mixed method exploration." Journal of Oral Biology and Craniofacial Research. 2024;14(2):185-191. - https://pmc.ncbi.nlm.nih.gov/articles/PMC10891327 (oral surgery extraction visits had the highest missed-appointment rate of any specialty studied, 16.7%, vs 15.33% for scaling and root planing)
+2. British Dental Journal, 2023 - https://www.nature.com/articles/s41415-023-5505-6 (analysis of oral surgery referrals received via an electronic referral management system in England, March 2019-December 2021, more than 1.75 million referrals, rising sharply and straining capacity)
+3. NHS Getting It Right First Time (GIRFT), 2025 Somerset-area case study - cohort of 122 patients waiting 39-52 weeks for an OMFS assessment alone, average ~104 weeks referral-to-treatment-completion across the service
+
+Pre-write duplicate check: Webflow CMS live slug filter for "oral-surgery-patient-scheduling-software" returned zero items; live curl https://clinekthealth.com/blog/oral-surgery-patient-scheduling-software returned HTTP 404 before writing. Confirmed clear.
