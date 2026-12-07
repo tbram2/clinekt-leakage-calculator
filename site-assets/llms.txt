@@ -61,7 +61,6 @@ How to start: book a 15-minute demo at https://clinekthealth.com/book-a-demo. We
 - [AI front desk](https://clinekthealth.com/ai-front-desk): an AI front desk for medical practices, also called front office automation: AI agents answer every call, text, and message on the practice's website in the practice's name, schedule the visit directly into the practice's existing EHR schedule, verify insurance eligibility, work referrals, and bring back overdue patients, at any hour; the AI medical receptionist is one part of it; twelve specialty links
 - [Patient recall and reactivation](https://clinekthealth.com/blog/patient-recall-software): what recall software must do beyond the reminder, and how conversational outreach books the visit
 - [Healthcare marketing ROI](https://clinekthealth.com/marketing-roi): proving marketing spend in completed procedures by channel
-- [Leakage calculator](https://clinekthealth.com/leakage-calculator): free tool estimating what patient leakage costs a practice each month
 
 ## Solutions by specialty
 
