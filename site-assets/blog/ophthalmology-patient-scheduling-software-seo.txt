@@ -1,0 +1,30 @@
+Meta title (<=60 chars): Ophthalmology Patient Scheduling Software: AI Guide
+Character count: 53
+
+Meta description (<=155 chars): What ophthalmology scheduling software should handle: referrals, visit types, injections, urgent calls, and how to evaluate it.
+Character count: 130
+
+Slug: ophthalmology-patient-scheduling-software
+
+Target queries (WO-K1 item 5 of 13, queue/2026-12-01/wo-k-ten-search-targets.md; supports locked targets 4/5/6 "patient scheduling software" cluster):
+- ophthalmology patient scheduling software
+- ophthalmology scheduling software
+- eye clinic scheduling software
+- cataract surgery scheduling software
+- ophthalmology referral scheduling
+
+Short Description (CMS field, <=155 chars): What ophthalmology scheduling software should handle: referrals, visit types, injections, urgent calls, and how to evaluate it.
+
+Named sources used (verified live this run, 2026-12-08):
+1. Clinical Ophthalmology, 2015 - https://pmc.ncbi.nlm.nih.gov/articles/PMC4370946 (study of 51,529 ophthalmology appointments; no-show rate rose from 9.1% at 0-2 weeks' lead time to 38.3% at 6 months in resident clinics, and from 2.4% to 6.9% in faculty clinics over the same window)
+2. Journal of Academic Ophthalmology, 2020;12(1):e67-e73 - https://thieme-connect.com/products/ejournals/html/10.1055/s-0040-1712171 (ophthalmology resident clinic study; overall no-show rate 28.4%, 21.8% in subspecialty clinics; new-patient status, younger age and longer lead time all independently linked to higher no-show odds)
+3. CMAJ Open, 2023 - https://cmajopen.ca/content/11/2/E329 (Ontario, Canada population study of cataract surgery wait times 2005-2019; roughly 35% of patients did not meet the province's wait-time target between referral and surgery)
+
+Pre-write duplicate check: Webflow CMS live slug filter for "ophthalmology-patient-scheduling-software" (checked via direct curl, see below) returned HTTP 404 before writing. Confirmed clear. Note: this is a different slug from the existing "ophthalmology-patient-engagement-software" post (frozen title/meta history in state/title-meta-freeze.json) - no overlap, different search target per WO-K1/WO-K3.
+
+Live pre-write curl checks (2026-12-08):
+- https://clinekthealth.com/blog/ophthalmology-patient-scheduling-software -> 404 (confirmed clear)
+- https://clinekthealth.com/ophthalmology -> 200
+- https://clinekthealth.com/patient-scheduling-software -> 200
+- https://clinekthealth.com/blog/best-patient-scheduling-software -> 200
+- https://clinekthealth.com/book-a-demo -> 200
