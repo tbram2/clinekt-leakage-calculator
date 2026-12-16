@@ -1,0 +1,34 @@
+Meta title (<=60 chars): Pediatric Patient Scheduling Software: AI Guide
+Character count: 49
+
+Meta description (<=155 chars): What pediatric scheduling software should handle: visit types, parent booking, referrals and after-hours requests.
+Character count: 117
+
+Slug: pediatric-patient-scheduling-software
+
+Target queries (WO-K1 item 9 of 13, queue/2026-12-01/wo-k-ten-search-targets.md; supports locked targets 4/5/6 "patient scheduling software" cluster):
+- pediatric patient scheduling software
+- pediatric scheduling software
+- pediatrician appointment scheduling software
+- pediatric appointment scheduling software
+- sports physical scheduling
+
+Short Description (CMS field, <=155 chars): What pediatric scheduling software should handle: visit types, parent booking, referrals and after-hours requests.
+
+Named sources used (verified via WebSearch this run, 2026-12-16):
+1. Jimenez ME, Barg FK, Guevara JP, Gerdes M, Fiks AG (Rutgers Robert Wood Johnson Medical School), Journal of Developmental & Behavioral Pediatrics, 2017 - https://www.rutgers.edu/news/children-experience-long-wait-times-developmental-and-behavioral-specialists (mystery-shopper study of 140 developmental-behavioral pediatric programs at children's hospitals; of 75 that gave a wait time, average was nearly 5.5 months for a new appointment)
+2. Abdus S and Selden TM, "Adherence With Recommended Well-Child Visits Has Grown, But Large Gaps Persist," Health Affairs, 2013 - https://www.healthaffairs.org/doi/full/10.1377/hlthaff.2012.0691 (ratio of actual-to-recommended well-child visits rose from 46.3% in 1996-98 to 58.9% in 2007-08)
+3. Zickafoose JS, DeCamp LR, Prosser LA, Journal of Pediatrics, 2013 - https://pmc.ncbi.nlm.nih.gov/articles/PMC3796049 (survey of 820 parents; 47% had weekend access to their child's primary care office, 23% had access after 5pm on weeknights, roughly half did not know if after-hours access existed)
+
+Pre-write duplicate check: Webflow CMS live slug filter on the Blogs collection (collection_id 698f93a7f3fe10ac9229e550) for "patient-scheduling-software" returned 10 items (the 8 WO-K1 guides published so far - dermatology, dental, physical-therapy, oral-surgery, ophthalmology, primary-care, urology, cardiology - plus best-patient-scheduling-software and orthopedic-patient-scheduling-software). No pediatric item existed. Direct curl to the candidate URL also confirmed clear.
+
+Live pre-write curl checks (2026-12-16):
+- https://clinekthealth.com/blog/pediatric-patient-scheduling-software -> 404 (confirmed clear)
+- https://clinekthealth.com/pediatrics -> 200
+- https://clinekthealth.com/patient-scheduling-software -> 200
+- https://clinekthealth.com/blog/best-patient-scheduling-software -> 200
+- https://clinekthealth.com/blog/what-is-patient-self-scheduling -> 200
+
+Note: no customer-proof paragraph (Baldwin Bone & Joint / Ventura) included in this post. WO-K copy rules (queue/2026-12-01/wo-k-ten-search-targets.md) restrict named results to orthopedic claims only ("No claim of a customer in any other specialty"); the live dermatology and ophthalmology WO-K1 guides follow the same precedent and omit the section for non-orthopedic specialties.
+
+CTA note: this post links /book-a-demo only. /leakage-calculator is retired per RULES 2026-12-07 and is not linked anywhere in this post (the older orthopedic and dermatology guides still link it; out of scope to fix here, that is overnight-ops/laptop territory, not a WO-K1 new-post edit).
