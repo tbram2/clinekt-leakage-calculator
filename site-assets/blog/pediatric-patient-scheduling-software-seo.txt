@@ -32,3 +32,5 @@ Live pre-write curl checks (2026-12-16):
 Note: no customer-proof paragraph (Baldwin Bone & Joint / Ventura) included in this post. WO-K copy rules (queue/2026-12-01/wo-k-ten-search-targets.md) restrict named results to orthopedic claims only ("No claim of a customer in any other specialty"); the live dermatology and ophthalmology WO-K1 guides follow the same precedent and omit the section for non-orthopedic specialties.
 
 CTA note: this post links /book-a-demo only. /leakage-calculator is retired per RULES 2026-12-07 and is not linked anywhere in this post (the older orthopedic and dermatology guides still link it; out of scope to fix here, that is overnight-ops/laptop territory, not a WO-K1 new-post edit).
+
+Schema fix (2026-12-16, same run): confirmed the Blogs template only auto-emits BlogPosting/BreadcrumbList JSON-LD, not FAQPage (same finding as the 2026-12-15 cardiology post). The FAQPage JSON-LD block above was appended as a manually-embedded <script type="application/ld+json"> tag at the end of body-1, republished item-level, and live-verified via curl (FAQPage string present on the live page).
