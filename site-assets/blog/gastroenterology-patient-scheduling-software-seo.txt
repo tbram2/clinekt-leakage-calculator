@@ -1,0 +1,29 @@
+Meta title (<=60 chars): Gastroenterology Patient Scheduling Software: AI Guide
+Character count: 54
+
+Meta description (<=155 chars): What gastroenterology scheduling software should handle: visit types, referrals, insurance and after-hours requests.
+Character count: 116
+
+Slug: gastroenterology-patient-scheduling-software
+
+Target queries (WO-K1 item 13 of 13, FINAL ITEM, queue/2026-12-01/wo-k-ten-search-targets.md; supports locked targets 4/5/6 "patient scheduling software" cluster):
+- gastroenterology patient scheduling software
+- gastroenterology scheduling software
+- GI appointment scheduling software
+- colonoscopy scheduling software
+- gastroenterology practice scheduling
+
+Short Description (CMS field, <=155 chars): What gastroenterology scheduling software should handle: visit types, referrals, insurance and after-hours requests.
+
+Named sources used (verified via WebSearch + WebFetch this run, 2026-12-22):
+1. AMN Healthcare (formerly Merritt Hawkins), "2025 Survey of Physician Appointment Wait Times" - https://www.amnhealthcare.com/siteassets/amn-insights/physician/ps-2025-physician-appt-wait-times---wp-v6.pdf (gastroenterology averaged a 40-day new-patient wait across 15 major metro areas, the first year GI was included in the survey, and the longest average wait of the specialties tracked; figure double-checked via WebFetch summary of techtarget.com's report on the same survey before use)
+2. U.S. Preventive Services Task Force, "Final Recommendation Statement: Colorectal Cancer Screening," finalized May 18, 2021 - https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening (lowered the recommended starting age for colorectal cancer screening from 50 to 45, B grade for ages 45-49)
+3. Corley DA et al., "Association Between Time to Colonoscopy after a Positive Fecal Test Result and Risk of Colorectal Cancer and Cancer Stage at Diagnosis," JAMA, 2017 - https://pmc.ncbi.nlm.nih.gov/articles/PMC6343838 (cohort of ~70,000 FIT-positive patients; colonoscopy delayed beyond 6 months associated with higher CRC risk and more advanced stage at diagnosis vs. completion at 8-30 days)
+
+Pre-write duplicate check (2026-12-22): Live curl https://clinekthealth.com/blog/gastroenterology-patient-scheduling-software -> 404 (confirmed clear). https://clinekthealth.com/gastroenterology -> 200. https://clinekthealth.com/patient-scheduling-software -> 200. https://clinekthealth.com/blog/best-patient-scheduling-software -> 200. https://clinekthealth.com/blog/orthopedic-patient-scheduling-software -> 200 (format reference, not copied). This is WO-K1 item 13 of 13 (queue/2026-12-01/wo-k-ten-search-targets.md) -- the FINAL item in the specialty scheduling-guide rotation; closes out WO-K1 once live.
+
+Note: no customer-proof paragraph (Baldwin Bone & Joint / Ventura) included in this post. WO-K copy rules (queue/2026-12-01/wo-k-ten-search-targets.md) restrict named results to orthopedic claims only ("No claim of a customer in any other specialty"); the pediatric, dermatology and ophthalmology WO-K1 guides follow the same precedent and omit the section for non-orthopedic specialties. This post follows the same precedent.
+
+CTA note: this post links /book-a-demo only. /leakage-calculator is retired per RULES 2026-12-07 and is not linked anywhere in this post.
+
+Schema: the Blogs template only auto-emits BlogPosting/BreadcrumbList JSON-LD (confirmed precedent, 2026-12-15/16 posts). The FAQPage JSON-LD block in the companion -schema.html file is appended as a manually-embedded <script type="application/ld+json"> tag at the end of body-1, republished item-level, and live-verified via curl (FAQPage string present on the live page) after publish.
