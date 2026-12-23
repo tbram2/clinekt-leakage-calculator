@@ -1,0 +1,37 @@
+Meta title (<=60 chars): What Is a Patient Engagement Platform? (2026 Guide)
+Character count: 52
+
+Meta description (<=155 chars): What a patient engagement platform actually does, how it differs from a portal, and how to evaluate one before you buy.
+Character count: 121
+
+Slug: what-is-a-patient-engagement-platform
+
+Target queries (WO-K2 item 1 of 3, queue/2026-12-01/wo-k-ten-search-targets.md; supports locked target 3 "patient engagement platform"):
+- what is a patient engagement platform
+- patient engagement platform
+- patient engagement platform vs patient portal
+- what counts as a patient engagement platform
+
+Short Description (CMS field, <=155 chars): What a patient engagement platform actually does, how it differs from a portal, and how to evaluate one before you buy.
+
+Named sources used (reused from already-verified, already-published sibling posts on the same cluster, identical claim + URL + year; not re-verified fresh this run):
+1. ASTP/ONC, "Individuals' Access and Use of Patient Portals and Smartphone Health Apps, 2024," 2025 data brief - https://www.healthit.gov/data/data-briefs/individuals-access-and-use-patient-portals-and-smartphone-health-apps-2024 (65% of individuals offered and accessed an online medical record or patient portal in 2024; 59% had more than one portal with no app to combine them)
+2. MGMA Stat poll, 2025 - https://www.mgma.com/mgma-stat/meeting-pressure-on-patient-digital-self-scheduling (71% of practices have fewer than a quarter of their patients booking with digital self-scheduling tools)
+3. Cochrane review of appointment reminder studies, 2013 - https://pmc.ncbi.nlm.nih.gov/articles/PMC6485985/ (clinic attendance 67.8% no reminder, 78.6% text reminder, 80.3% phone call reminder)
+4. MGMA Stat poll (April 2025), reported 2026 - https://mgma.com/mgma-stat/automatic-for-the-people-ai-for-front-office-access (19% of medical groups used an automated chat or virtual assistant tool for patient communication)
+
+All four figures are identical in claim, source and URL to the already-live, already-fact-checked patient-engagement-solutions post (published 2026-12-01, part of the same WO-K cluster) and the already-live patient-engagement-vs-patient-activation post (ONC stat only) -- reused rather than re-verified fresh, consistent with the safety rail against introducing new unverified numbers. No new stat was added this run.
+
+Baldwin Bone & Joint (263 qualified surgical leads / 159 appointments / 60% booking rate, last quarter) and Ventura Orthopedics (more than 300 completed appointments / more than 200 new patients in month one, verified in EHR) verified against gbrain results/_overview (current canon as of this run) and against the exact wording in queue/2026-12-01/wo-k-ten-search-targets.md's WO-K copy rules before use. Both named as orthopedic results only, per the same copy rules ("No claim of a customer in any other specialty").
+
+Pre-write duplicate check (2026-12-23): Live curl https://clinekthealth.com/blog/what-is-a-patient-engagement-platform -> 404 (confirmed clear). Not present in the live Blogs CMS collection (checked via data_cms_tool list_collection_items, slug filter). https://clinekthealth.com/patient-engagement-software -> 200. https://clinekthealth.com/blog/patient-engagement-solutions -> 200 (read in full for conventions/differentiation; not copied). https://clinekthealth.com/blog/patient-engagement-vs-patient-activation -> 200 (read in full as the cross-link candidate). https://clinekthealth.com/blog/best-ai-patient-engagement-software-by-ehr -> 200. https://clinekthealth.com/orthopedics -> 200.
+
+Differentiation from the already-live patient-engagement-solutions post (same cluster, published 2026-12-01): that post organizes the category by PRACTICE TYPE (solo, specialty group, multi-location, health system) and answers "which solution fits my practice." This post organizes the category by DEFINITION (portal vs messaging tool vs platform vs AI agent) and answers "what is a patient engagement platform, and how is it different from a portal or a point tool." The two pages link to each other once each; no duplicate framing or repeated section structure.
+
+CTA note: this post links /book-a-demo only. /leakage-calculator is retired per RULES 2026-12-07 and is not linked anywhere in this post.
+
+Positioning check (grepped the saved .md against the forbidden-term list before writing to Webflow): no "patient activation" claim for Clinekt, no agent count ("three agents"/"four agents"), no dollar figures, no "month to month", no "free trial"/"first month free", no "chatbot", no "open slots"/"real-time availability"/"double booking"/"syncs"/"read-only"/"write-back", no SOC 2 statement, no all caps, no em dashes, no competitor named. Zero hits.
+
+Schema: FAQPage JSON-LD is manually embedded as a <script type="application/ld+json"> tag at the end of body-1 (same convention as every WO-K1/WO-K2-era post since 2026-12-15); the companion -schema.html file here holds the identical block for the record. The Blogs template auto-emits BlogPosting/BreadcrumbList JSON-LD.
+
+Cross-link (step 7): patient-engagement-vs-patient-activation (item 6a5e73751239090b2e43793a, not frozen, prior freeze expired 2026-11-27) gets one new body-2 sentence pointing to this new post. Title/meta/H1/slug/body-1 of that item are untouched.
