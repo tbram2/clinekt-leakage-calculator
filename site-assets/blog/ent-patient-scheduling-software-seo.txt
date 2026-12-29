@@ -1,0 +1,31 @@
+Meta title (<=60 chars): ENT Patient Scheduling Software: AI Guide
+Character count: 42
+
+Meta description (<=155 chars): What ENT scheduling software should handle: referrals, allergy visits, hearing checks, urgent calls, and how to evaluate it.
+Character count: 126
+
+Slug: ent-patient-scheduling-software
+
+Target queries (WO-K3 self-chosen, queue/2026-12-01/wo-k-ten-search-targets.md; serves locked target 4 "patient scheduling software", targets 1-6 weighted ahead of 7-10 per WO-K3 section 3; one level down per WO-K3 section 2 since no slug yet owns a search for the ENT specialty):
+- ENT patient scheduling software
+- ENT scheduling software
+- otolaryngology scheduling software
+- ENT appointment scheduling
+- ENT referral scheduling
+
+Short Description (CMS field, <=155 chars): What ENT scheduling software should handle: referrals, allergy visits, hearing checks, urgent calls, and how to evaluate it.
+
+Named sources used (verified live this run, 2026-12-29):
+1. Otolaryngology-Head and Neck Surgery, 2024 (Allred CM, Bonilla-Velez J, et al., "Effect of an Outbound Scheduling Team on the Timeliness of Scheduling Referrals to Pediatric Otolaryngology") - https://pmc.ncbi.nlm.nih.gov/articles/PMC12500343 (retrospective cohort of 7,675 pediatric otolaryngology referrals over 3 years; contacting families within 1 business day cut median referral-to-scheduling lag from 6 days to 1 day, P<.001; eliminated a statistically significant wait-time gap for families who speak a language other than English, P=.131 post-change)
+2. Cureus, 2024 (Yuhan BT, Yasuda MA, Joshi R, Charous S, Hurtuk A, "No-Show Rates in an Academic Otolaryngology Practice Before and During the COVID-19 Pandemic," 2024 Feb 11;16(2):e54015, doi 10.7759/cureus.54015) - https://pmc.ncbi.nlm.nih.gov/articles/PMC10929764 (121,347 scheduled visits over 3 years; overall nonattendance 18.3%, no-show 8.9%; online self-scheduled visits had 25.3% nonattendance vs 17.9% for phone/in-person scheduled visits, P<.001)
+3. OTO Open, 2023 ("Evaluation of Wait Times for Otolaryngology Appointments in Illinois," Jul 12 2023, vol 7 issue 3 article e63) - https://pmc.ncbi.nlm.nih.gov/articles/PMC10336491 (158 of 291 Illinois otolaryngologists called as a posing new patient; average new-patient waits 18.0 days sudden hearing loss, 22.6 days neck mass, 25.5 days chronic sinusitis). Note: this exact source is also cited on the live /blog/ai-front-desk-for-ent-practices post (different angle: front-office technology stack vs. this post's scheduling-vendor-evaluation angle); reused deliberately as the most directly relevant named ENT wait-time source rather than introduce a less-verified one.
+
+Pre-write duplicate/gap check (2026-12-29): WO-K2 (healthcare-chatbot-vs-ai-agent) was found already live (published 2026-12-25, state/title-meta-freeze.json entry confirmed) before this run started, closing WO-K2. Per WO-K3 (self-chosen, after WO-K1/WO-K2), reviewed the live sitemap for every WO-K target 1-6 (scheduling and engagement) owning slug and found all ten locked targets already have an owning post EXCEPT a specialty-level gap: the /patient-scheduling-software hub page already has live tiles for "ENT" and "Allergy and Asthma" (both linking to their /ent and /allergy-asthma specialty pages, confirmed via curl of the hub page HTML) but neither specialty has ANY scheduling-guide post, unlike all 13 WO-K1 specialties. ENT already has one related post (ai-front-desk-for-ent-practices, live) making it a thinner content gap than allergy-asthma (zero posts); chose ENT to extend an existing cluster. This follows the WO-K1 specialty-scheduling-guide pattern and WO-K3 rule 1 (serves locked target 4, links /patient-scheduling-software with the exact anchor "patient scheduling software" in the first 150 words) and rule 3 (targets 1-6 weighted ahead of 7-10; an available target-9 gap, obgyn-referral-management-software, confirmed 404, was passed over for this higher-weighted target-4 ENT scheduling gap).
+
+Live pre-write curl checks (2026-12-29):
+- https://clinekthealth.com/blog/ent-patient-scheduling-software -> 404 (confirmed clear)
+- https://clinekthealth.com/ent -> 200
+- https://clinekthealth.com/patient-scheduling-software -> 200
+- https://clinekthealth.com/blog/best-patient-scheduling-software -> 200
+- https://clinekthealth.com/blog/ai-front-desk-for-ent-practices -> 200 (cross-link target, step 7)
+- https://clinekthealth.com/book-a-demo -> 200

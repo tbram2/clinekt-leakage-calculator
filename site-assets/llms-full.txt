@@ -3752,6 +3752,20 @@ FAQ digest: ophthalmology scheduling software does not replace the front desk; i
 
 ---
 
+# ENT Patient Scheduling Software: The AI Buying Guide
+Source: https://clinekthealth.com/blog/ent-patient-scheduling-software
+Published: 2026-12-29
+
+Direct answer: ENT patient scheduling software works when it can tell a toddler's fourth ear infection apart from a new referral for a neck mass, and keep a patient on an allergy-shot or hearing-check interval instead of a one-time reminder.
+
+Key takeaways: ENT scheduling has to sort more than five visit types (referred new-patient consult, routine follow-up, pre-operative evaluation, surgical day, a fixed post-operative follow-up sequence, a recurring allergy-shot visit, a hearing aid or audiology check, and a same-day urgent complaint); otolaryngology spans an unusually wide age range for a single specialty's regular schedule; a 2024 study of 7,675 pediatric otolaryngology referrals found that contacting families within one business day cut the median referral-to-scheduling lag from 6 days to 1 day and closed a wait-time gap for families who speak a language other than English (Otolaryngology-Head and Neck Surgery, 2024); at one academic practice, visits booked through online self-scheduling had a 25.3% nonattendance rate against 17.9% for phone or in-person scheduled visits (Cureus, 2024); a 2023 study of Illinois otolaryngology offices found average new-patient waits of 18.0 days for sudden hearing loss, 22.6 days for a neck mass and 25.5 days for chronic sinusitis (OTO Open, 2023).
+
+Section summaries: the visit types an ENT scheduling tool needs to tell apart (referred new-patient consult, recurring pediatric visit, audiology and hearing aid visit, allergy visit, voice and sinus follow-up, pre-operative evaluation and surgical day, post-operative follow-up sequence, and a same-day urgent visit). How referrals should work, since ENT is a referral specialty fed by pediatricians, primary care, urgent care and audiology, citing the 2024 Otolaryngology-Head and Neck Surgery referral-lag study. How a recurring allergy-shot or hearing-check patient differs from a one-time reminder, needing a clinical interval rather than a single booking. What urgent and after-hours ENT calls should look like, with a true emergency escalated to a person right away as the practice decides, not a vendor default. The numbers behind ENT scheduling, citing Otolaryngology-Head and Neck Surgery 2024 (referral lag cut from 6 to 1 day), Cureus 2024 (25.3% vs 17.9% nonattendance by scheduling channel), and OTO Open 2023 (new-patient wait times by condition). How Clinekt handles ENT scheduling (Inbound, Recall, Outbound, Care agents working one patient list; named results are from orthopedics, Ventura Orthopedics and Baldwin Bone & Joint, not ENT). A six-question vendor evaluation list.
+
+FAQ digest: ENT scheduling software does not replace the front desk; it handles repetitive booking, reminding and follow-up work. It should capture the referring provider and reason for referral before the visit is booked, including for a child's recurring ear infections or a new neck mass. It should manage a recurring allergy-shot or hearing aid check patient on their own clinical interval. Most patients try to book outside normal office hours, including urgent ones. The best patient scheduling software depends on a practice's mix of referred patients, pediatric volume and recurring allergy or hearing care (links to /blog/best-patient-scheduling-software).
+
+---
+
 # Primary Care Patient Scheduling Software: The AI Buying Guide
 Source: https://clinekthealth.com/blog/primary-care-patient-scheduling-software
 Published: 2026-12-09
