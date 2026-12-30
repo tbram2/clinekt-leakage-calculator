@@ -3766,6 +3766,20 @@ FAQ digest: ENT scheduling software does not replace the front desk; it handles 
 
 ---
 
+# Allergy and Asthma Patient Scheduling Software: The AI Buying Guide
+Source: https://clinekthealth.com/blog/allergy-asthma-patient-scheduling-software
+Published: 2026-12-30
+
+Direct answer: allergy and asthma patient scheduling software works when it can turn a single referral into years of correctly spaced visits, not just one appointment, because most of what a busy allergy and asthma practice schedules is a recurring immunotherapy series rather than a one-time visit.
+
+Key takeaways: allergy and asthma scheduling has to sort several visit types (new patient consult, skin or intradermal allergy testing, supervised food or drug challenge, immunotherapy/allergy shot visit, asthma follow-up with lung function testing, and an urgent visit for a severe reaction or asthma attack); most new patients arrive by referral, often after a reaction or a child's eczema or hives that has not cleared with first-line treatment; immunotherapy is a series that runs weekly at the start and then monthly for three to five years, not a stand-alone appointment; a single-center study found a 34.8% dropout rate within the first three years of immunotherapy, highest in year one (Lemberg ML et al., Patient Preference and Adherence, 2017); 8.6% of US adults and 6.5% of US children currently have asthma (CDC, National Center for Health Statistics, 2024).
+
+Section summaries: the visit types an allergy and asthma scheduling tool needs to tell apart (new patient consult, skin or intradermal testing, supervised food or drug challenge, immunotherapy visit, asthma follow-up, and an urgent visit for a reaction or asthma attack). How referrals and insurance should work, since most new patients arrive by referral and allergy testing, immunotherapy and biologics each carry their own billing and prior-authorization rules. What after-hours booking and staying on an immunotherapy schedule look like for patients and parents. The numbers behind allergy and asthma scheduling, citing CDC asthma prevalence data and the Lemberg et al. 2017 immunotherapy adherence study. How Clinekt handles allergy and asthma scheduling (Inbound, Recall, Outbound, Care agents working one patient list; no customer result claimed for this specialty). A six-question vendor evaluation list.
+
+FAQ digest: allergy and asthma scheduling software does not replace the front desk; it handles repetitive booking, reminding and follow-up work. It should keep patients on their immunotherapy shot schedule across years, not treat each shot as a stand-alone appointment. It should capture the referring pediatrician or physician and the reason for referral at booking. Most patients and parents try to book outside normal office hours for a new reaction or a worsening asthma symptom. The best patient scheduling software depends on a practice's mix of testing volume, immunotherapy caseload and referral patterns (links to /blog/best-patient-scheduling-software).
+
+---
+
 # Primary Care Patient Scheduling Software: The AI Buying Guide
 Source: https://clinekthealth.com/blog/primary-care-patient-scheduling-software
 Published: 2026-12-09

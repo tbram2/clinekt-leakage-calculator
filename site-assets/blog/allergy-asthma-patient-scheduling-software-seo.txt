@@ -1,0 +1,3 @@
+seo-title: Allergy & Asthma Patient Scheduling Software: AI Guide
+short-description: What allergy and asthma scheduling software should handle: visit types, immunotherapy, referrals and after-hours requests.
+target queries: patient scheduling software; allergy and asthma scheduling software; immunotherapy adherence scheduling
