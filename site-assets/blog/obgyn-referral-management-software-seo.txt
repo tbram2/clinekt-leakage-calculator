@@ -1,0 +1,49 @@
+Name (H1 / CMS Name field): OB/GYN Referral Management Software: Where Referrals Stall
+Slug: obgyn-referral-management-software
+Date: 2026-12-31
+Category: Blog
+
+seo-title (<=60 chars, drives <title> tag, no fallback to Name per playbook hard requirement):
+OB/GYN Referral Management Software (2026)
+(44 chars)
+
+short-description (<=155 chars):
+Why OB/GYN referrals, including the postpartum handoff to primary care, stall, and what referral management software should do about it.
+(139 chars)
+
+Target queries:
+- obgyn referral management software
+- ob/gyn referral management software
+- postpartum referral follow up
+- maternal fetal medicine referral tracking
+- gynecology referral leakage
+
+Thumbnail (fixed asset per standing 2026-10-12 directive, never image-generated):
+- fileId: 6ab2e9883f43dcf6eefd56e1
+- url: https://cdn.prod.website-files.com/698f93a7f3fe10ac9229e523/6ab2e9883f43dcf6eefd56e1_blog-card-clinekt-wordmark.png
+- alt: Clinekt
+
+Internal links used (4): /obgyn, /referral-management-software, /patient-scheduling-software, /book-a-demo, /case-studies/baldwin-bone-joint-ai-case-study
+
+External named sources (3, OB/GYN-specific, hyperlinked in body where a live URL exists):
+1. Malhotra R, Parikh A, Sous N, Thomas P, Gittens-Williams L, Feurdean M. "Bridging the Postpartum Cliff-First Year Outcomes of a Postpartum Transition to Primary Care Clinic." Women's Health Reports. 2025. DOI 10.1177/26884844251379414, published 2025-09-22. Retrospective chart review (Jan 2023-Jul 2024) of patients referred from maternal-fetal medicine to primary care via a dedicated postpartum transition clinic: 93.4% attended the 6-week postpartum OB/GYN visit, but only 53.8% attended the first primary care visit; 30.2% of missed visits were rescheduled, overall eventual show rate 70.8%. Verified via WebSearch summary of the paper (Rutgers New Jersey Medical School authors, journal, DOI, and figures corroborated); full text not directly fetched this session.
+2. American College of Obstetricians and Gynecologists. "Optimizing Postpartum Care." Committee Opinion No. 736, May 2018 (reaffirmed 2021). Calls for a comprehensive postpartum visit no later than 12 weeks after birth, with the patient and her OB/GYN identifying who assumes her ongoing primary care. Verified via WebSearch secondary-source corroboration (timing and handoff language consistent across multiple summaries); primary ACOG document not directly fetched this session.
+3. AMN Healthcare. "2025 Survey of Physician Appointment Wait Times." 2025, reported in AMN's own physician blog "The Growing Challenges with Physician Appointment Wait Times" (2025-06-30). OB/GYN averaged 41.8 days for a new-patient appointment, a 79% increase since the survey began tracking the specialty in 2004. Same underlying source already used and verified on the live gastroenterology-referral-management-software post (2026-12-01); figure re-confirmed via WebSearch this run (AMN Healthcare 2025 survey, MGMA's own citation of the same AMN figure).
+
+Compliance notes:
+- No "visitor", "read-only", "open slots", "real-time availability", "double booking", "syncs", "write-back", "symptom checker", "chatbot", "patient activation" (category word), "four agents"/"4 agents"/"three agents"/"all four", "diagnosis", "BAA", "SOC 2" anywhere (verified via grep, clean).
+- No em/en dashes anywhere (verified via grep, clean).
+- No dollar figures for Clinekt pricing/results (verified via grep, clean); third-party stats have no dollar figures either.
+- No "free pilot"/"free trial"/"first month free"/"month to month" wording (verified via grep, clean).
+- Agents referenced individually, in order, one word each, lowercase: Inbound, Recall, Outbound, Care, never counted.
+- Baldwin Bone & Joint proof point used with explicit cross-specialty caveat ("an orthopedic group rather than an OB/GYN practice"), canon numbers verified directly against Clinekt Brain/results/_overview.md via gbrain (263 qualified surgical leads / 159 appointments / 60% booking rate, single quarter, founder-verified 2026-07-01).
+- Ventura Orthopedics NOT used in this post. gbrain results/_overview canon reads "450 leads, 215+ appointments in first month (over 215, never 250/300)" (founder-verified 2026-09-22), but several already-live posts (ent-patient-scheduling-software, what-is-a-patient-engagement-platform, what-is-an-ai-medical-receptionist) quote "more than 300 completed appointments" for Ventura, which the canon note explicitly forbids. Not fixed here (existing-item edits outside this run's scope beyond the one permitted cross-link); flagged separately in flags/2026-12-31.md for Taylor.
+- 82% after-hours stat matches canon (results/_overview.md: "82% of patients try to book outside office hours").
+- /obgyn page itself NOT edited; only linked to.
+- Body uses h2/h3/p/strong/a/ul/ol only, no tables.
+- ~1,250 words, 9 H2s, 5 FAQ H3s, 1 ordered list (6-step how-to), 1 unordered list (key takeaways).
+
+Topic selection rationale (why this topic, why today):
+- Re-scanned the live /patient-scheduling-software hub (curl of the rendered HTML) for any specialty tile still pointing at a missing scheduling-guide post, per WO-K3 rule 3's standing instruction to check the hub before falling back to self-selection. Checked all 16 specialty slugs live (dental, dermatology, physical-therapy, oral-surgery, ophthalmology, primary-care, urology, cardiology, pediatric, rheumatology, behavioral-health, obgyn, gastroenterology, ent, allergy-asthma, orthopedic): every one returns HTTP 200 on its <specialty>-patient-scheduling-software guide. No hub gap found.
+- Per the brain's own note on queue/2026-12-01/wo-k-ten-search-targets.md and marketing/blog-content-engine.md (2026-12-29 entry), the next WO-K3 candidate when no hub gap exists is the open target-9 gap, referral-management-software (target 9, "referral management software", 100-1K/mo volume). The /referral-management-software hub page already exists and owns that exact search (WO-K3 rule 2), so per rule 2 ("go one level down: a specialty, an EHR, a question buyers ask, a definition") the topic goes one level down to a specialty angle. Checked the live referral-management-software specialty roster (dermatology, family-medicine, gastroenterology, orthopedic already live, confirmed via local file listing + live curl) and found OB/GYN open.
+- Links /referral-management-software by name (target 9's page) and /obgyn by name, matching the established WO-K referral-management specialty pattern (dermatology/gastroenterology/orthopedic/family-medicine referral-management-software posts).
